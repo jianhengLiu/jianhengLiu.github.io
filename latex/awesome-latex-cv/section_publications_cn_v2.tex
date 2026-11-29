@@ -1,0 +1,96 @@
+% cv-cn-v2 论文区。
+% 每篇是一条 \cnwork。节选代表作时，把不需要的整段 \cnwork 注释掉即可。
+% \cnwork{链接}{GitHub 仓库}{英文题目}{中文题目}{作者}{发表场合}
+% 没有链接或仓库时，对应参数留空 {}。引用数按英文题目匹配。
+\sectionTitle{学术论文}{\faLeanpub}
+
+\definecolor{cvstargold}{HTML}{A67C00}
+
+\newcommand{\cvchip}[4]{%
+	\tcbox[
+		on line,
+		boxsep=0pt,
+		left=3.4pt,
+		right=3.4pt,
+		top=0.8pt,
+		bottom=0.8pt,
+		arc=2pt,
+		boxrule=0pt,
+		colback=#1,
+		colframe=#1,
+		fontupper=\fontsize{7.5}{9}\selectfont
+	]{\textcolor{#2}{#3}\hspace{0.2em}\textcolor{black!78}{#4}}%
+}
+\newcommand{\ghchip}[1]{%
+	\ifcsname githubstar@#1\endcsname
+		\cvchip{cvstargold!12}{cvstargold}{\faStar}{\csname githubstar@#1\endcsname}%
+		\hspace{0.35em}%
+	\fi
+}
+\newcommand{\citechip}[1]{%
+	\ifcsname citationcount@#1\endcsname
+		\cvchip{accentcolor!8}{accentcolor}{引用}{\csname citationcount@#1\endcsname}%
+	\fi
+}
+\newcommand{\pubbadges}[2]{%
+	\ifstrempty{#1}{}{\ghchip{#1}}%
+	\citechip{#2}%
+}
+% 一篇论文：一行英文（作者、题目、会议、星标与引用），一行中文。
+\newcommand{\cnwork}[6]{%
+	\item\begin{minipage}[t]{\linewidth}%
+	\raggedright
+	#5, ``\ifstrempty{#1}{#3}{\href{#1}{#3}},'' \textbf{\emph{#6}}.%
+	\hspace{0.45em}\pubbadges{#2}{#3}\par
+	\vspace{1pt}{\small\textcolor{black!58}{#4}}%
+	\end{minipage}%
+}
+
+\begin{itemize}[itemsep=0.45em, topsep=0.35em, parsep=0pt]
+
+\cnwork{https://jianhengliu.github.io/Projects/SpaRV/}{hku-mars/SpaRV}
+	{SpaRV: Sparse Radiance Voxels for Scalable Geometrically Consistent LiDAR-Visual Mapping and Rendering}
+	{面向大场景、具有几何一致性的激光-视觉建图与渲染的稀疏辐射体素}
+	{\textbf{Jianheng Liu}, Fu Zhang}
+	{TRO}
+
+\cnwork{https://jianhengliu.github.io/Projects/GS-SDF/}{hku-mars/GS-SDF}
+	{GS-SDF: LiDAR-Augmented Gaussian Splatting and Neural SDF for Geometrically Consistent Rendering and Reconstruction}
+	{激光增强的高斯溅射与神经有向距离场，用于几何一致的渲染与重建}
+	{\textbf{Jianheng Liu}, Yunfei Wan, Bowen Wang, Chunran Zheng, Jiarong Lin, Fu Zhang}
+	{IROS 2025}
+
+\cnwork{https://jianhengliu.github.io/Projects/M2Mapping/}{hku-mars/M2Mapping}
+	{Neural Surface Reconstruction and Rendering for LiDAR-Visual Systems}
+	{面向激光-视觉系统的神经表面重建与渲染}
+	{\textbf{Jianheng Liu}, Chunran Zheng, Yunfei Wan, Bowen Wang, Yixi Cai, Fu Zhang}
+	{ICRA 2025}
+
+\cnwork{https://github.com/HITSZ-NRSL/RIM}{HITSZ-NRSL/RIM}
+	{Towards Large-Scale Incremental Dense Mapping using Robot-centric Implicit Neural Representation}
+	{基于机器人中心隐式神经表示的大规模增量稠密建图}
+	{\textbf{Jianheng Liu}, Haoyao Chen}
+	{ICRA 2024}
+
+\cnwork{https://github.com/HITSZ-NRSL/ActiveImplicitRecon}{HITSZ-NRSL/ActiveImplicitRecon}
+	{Active Implicit Object Reconstruction using Uncertainty-guided Next-Best-View Optimziation}
+	{不确定性引导的下一最佳视角优化：主动隐式物体重建}
+	{\textbf{Jianheng Liu}*, Dongyu Yan*, Quanfeng Yu, Haoyao Chen, Mengmeng Fu}
+	{RAL 2023}
+
+\cnwork{https://github.com/HITSZ-NRSL/Dynamic-VINS}{HITSZ-NRSL/Dynamic-VINS}
+	{RGB-D Inertial Odometry for a Resource-restricted Robot in Dynamic Environments}
+	{面向资源受限机器人的动态环境 RGB-D 惯性里程计}
+	{\textbf{Jianheng Liu}, XuanFu Li, Yueqian Liu, Haoyao Chen}
+	{RA-L and IROS 2022}
+
+\cnwork{https://github.com/jianhengLiu/Vision-encoder-based-Payload-State-Estimator}{jianhengLiu/Vision-encoder-based-Payload-State-Estimator}
+	{Vision-encoder-based Payload State Estimation for Autonomous MAV With a Suspended Payload}
+	{基于视觉-编码器联合的自主飞行器悬挂负载状态估计}
+	{\textbf{Jianheng Liu}*, Yunfan Ren*, Haoyao Chen, Yunhui Liu}
+	{IROS 2021}
+
+\end{itemize}
+
+\vspace{0.35em}
+{\footnotesize\textcolor{black!45}{* 共同一作}}

@@ -1,0 +1,35 @@
+% !TEX TS-program = xelatex
+% !TEX encoding = UTF-8 Unicode
+% cv-cn-v2: 面向研发招聘。在 liujianheng-cv-cn 基础上：去求职意向、论文中英对照、压缩到一页。
+% 原版 liujianheng-cv-cn.tex 不改。
+
+\documentclass[localFont]{awesome-source-cv}
+
+\usepackage{zh_cn-adobefonts_external}
+\usepackage{github_stars}
+
+% 一页内排版：收紧页边距
+\geometry{top=1.0cm, bottom=1.0cm, left=1.3cm, right=1.3cm}
+
+\name{}{刘健恒}
+
+\photo{2.5cm}{potrait}
+\socialinfo{
+	\homepage{jianhengliu.github.io}
+	\github{jianhengliu}
+	\googlescholar{ZMbWaLkAAAAJ} \\
+	\smartphone{(+86) 15625293598}
+	\email{jianheng@connect.hku.hk}\\
+}
+
+\begin{document}
+
+	\makecvheader
+
+	\input{section_headline_cn_v2}
+	\input{section_education}
+	\input{section_publications_cn_v2}
+	\input{section_experience_cn_v2}
+	\input{section_awards_cn_v2}
+
+\end{document}
