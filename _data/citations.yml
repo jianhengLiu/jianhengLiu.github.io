@@ -2,15 +2,15 @@
 # Re-run: python3 latex/awesome-latex-cv/fetch_citations.py [--force]
 # Or wait for the weekly GitHub Action sync.
 
-active-implicit-recon: 51
+active-implicit-recon: 54
 adaptive-trajectory-uav: 7
-dynamic-vins: 136
-gs-sdf: 17
-lidar-geometric-prior: 2
-m2mapping: 12
+dynamic-vins: 138
+gs-sdf: 21
+lidar-geometric-prior: 3
+m2mapping: 14
 mesh-learner: 1
-rim: 12
+rim: 13
 sampling-based-view-planning: 3
-swept-volume: 4
+swept-volume: 7
 vision-encoder-payload: 12
 vision-inertial-hexacopter: 1
